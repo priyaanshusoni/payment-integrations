@@ -54,7 +54,7 @@ export async function POST(request: Request) {
         email: email,
         phoneNumber: phoneNumber,
       },
-      { status: 201 }
+      { status: 201 },
     );
   } catch (error) {
     console.error(error);
